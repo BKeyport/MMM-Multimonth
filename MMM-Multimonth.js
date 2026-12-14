@@ -1,5 +1,5 @@
 Module.register('MMM-Multimonth', {
-  // Default module config.
+   // Default module config.
   defaults: {
     startMonth: -1,
     staticStartMonth: false,
